@@ -1,0 +1,13 @@
+name: FacuSpawn
+version: '1.0'
+main: com.facumc.spawn.FacuSpawn
+api-version: '1.21'
+commands:
+  setspawndefault:
+    description: Establece el spawn global por defecto del servidor
+    usage: /setspawndefault
+    permission: facuspawn.admin
+permissions:
+  facuspawn.admin:
+    description: Permite establecer el spawn por defecto
+    default: op
